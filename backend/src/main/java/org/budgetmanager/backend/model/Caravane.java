@@ -1,6 +1,8 @@
 package org.budgetmanager.backend.model;
 
 import jakarta.persistence.*; // Or javax.persistence
+import org.apache.catalina.User;
+
 import java.io.Serializable;
 import java.math.BigDecimal; // For precise currency values
 import java.time.LocalDateTime;

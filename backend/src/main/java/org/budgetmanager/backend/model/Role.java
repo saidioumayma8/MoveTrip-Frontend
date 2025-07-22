@@ -2,7 +2,6 @@ package org.budgetmanager.backend.model;
 
 import jakarta.persistence.*;
 
-// ... (same as before)
 @Entity
 @Table(name = "roles")
 public class Role {
