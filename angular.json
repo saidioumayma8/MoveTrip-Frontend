@@ -21,11 +21,22 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
-              }
+                "input": "public",
+                "output": "/"
+              },
+              "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "src/assets/css/ionicons.min.css",
+              "src/assets/css/main.css",
+              "src/assets/css/swiper.css",
+              "src/assets/css/swipebox.min.css"
+            ],
+            "scripts": [
+              "src/assets/js/jquery.js",
+              "src/assets/js/main.js",
+              "src/assets/js/swipe.js"
             ]
           },
           "configurations": {
@@ -50,7 +61,7 @@
               "sourceMap": true
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "development"
         },
         "serve": {
           "builder": "@angular/build:dev-server",
@@ -78,11 +89,20 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "public",
+                "output": "/"
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "src/assets/css/ionicons.min.css",
+              "src/assets/css/main.css",
+              "src/assets/css/swiper.css"
+            ],
+            "scripts": [
+              "src/assets/js/jquery.js",
+              "src/assets/js/main.js",
+              "src/assets/js/swipe.js"
             ]
           }
         }
