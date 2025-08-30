@@ -1,0 +1,22 @@
+/* src/styles.css */
+
+:root {
+  /* Colors */
+  --white: #ffffff;
+  --blue: #2c4296;
+  --green: #48a66a;
+  --green-hover: #3d8c58;
+  --green-dark: #3a5c44;
+  --grey-light: #f5f5f5;
+  --grey-medium: #e0e0e0;
+  --grey-dark: #757575;
+  --text-color: #333333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--grey-light);
+  color: var(--text-color);
+}

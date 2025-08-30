@@ -1,0 +1,24 @@
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-bars">
+      <a href="#" class="navbar-title sidebar-toggle" (click)="toggleSidebar()"><i class="ion-navicon-round"></i></a>
+      <a routerLink="/" class="navbar-title">MoveTrip Time</a>
+    </div>
+    <div class="navbar-item">
+      <a routerLink="/" class="navbar-title">MoveTrip Time</a>
+      <ul>
+        <li><a [routerLink]="['/caravan-List']">Destination</a></li>
+        <li><a [routerLink]="['/add-caravan']">Add Caravane</a></li>
+        <li><a routerLink="/discover">Discover</a></li>
+        <li><a routerLink="/news"> News</a></li>
+        <li><button class="btn-login"  (click)="openAuthModal()">Login / Register</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<app-auth-modal
+  *ngIf="isAuthModalVisible"
+  [isModalVisible]="isAuthModalVisible"
+  (modalClose)="closeAuthModal()">
+</app-auth-modal>

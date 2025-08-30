@@ -1,0 +1,12 @@
+<div class="modal-overlay" [ngClass]="{'show-overlay': isModalVisible}"></div>
+<div class="modal-content" [ngClass]="{'show-modal': isModalVisible}">
+  <span class="close-button" (click)="closeAuthModal()">&times;</span>
+  <div *ngIf="isLoginView">
+    <app-login></app-login>
+    <p>Don't have an account? <a (click)="toggleView()">Register now</a></p>
+  </div>
+  <div *ngIf="!isLoginView">
+    <app-register></app-register>
+    <p>Already have an account? <a (click)="toggleView()">Login here</a></p>
+  </div>
+</div>
